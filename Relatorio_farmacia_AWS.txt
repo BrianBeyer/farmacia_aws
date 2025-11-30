@@ -1,0 +1,40 @@
+# RELATORIO DE IMPLEMENTACAO DE SERVICOS AWS
+
+Data: [data de inicio do projeto - 10/01/2026]
+Empresa: Abstergo Industries 
+Responsável: [Brian Beyer]
+
+## Introdução
+Este relatório apresenta o processo de implementação de ferramentas na empresa Abstergo Industries, realizado por Brian Beyer. O objetivo do projeto foi elencar 3 serviços AWS, com a finalidade de realizar diminuição de custos imediatos.
+
+## Descrição do Projeto
+O projeto de implementação de ferramentas foi dividido em 3 etapas, cada uma com seus objetivos específicos. A seguir, serão descritas as etapas do projeto:
+
+Etapa 1: 
+- [Elastic Compute Cloud]
+- [Utilizar o Amazon EC2 permite garantir economia de recursos, escalabilidade, elasticidade e alta disponibilidade para nosso e-commerce hospedado na nuvem.]
+- [O sistema de vendas dos nossos produtos será executado na AWS sem a necessidade de manter servidores físicos, pagando somente pelos recursos computacionais efetivamente utilizados.
+Com o uso de Auto Scaling e Load Balancer, o ambiente poderá aumentar automaticamente a capacidade conforme a demanda cresce, evitando perda de vendas, e reduzir recursos quando a carga diminuir, otimizando custos.
+Distribuindo as instâncias em múltiplas zonas de disponibilidade, garantimos que o sistema permaneça sempre acessível aos clientes. Além disso, é possível personalizar o tipo de instância e o tamanho dos recursos de acordo com as necessidades da empresa.]
+
+Etapa 2: 
+- [Relational Database Service]
+- [Armazenamento de banco de dados relacional]
+- [O Amazon RDS é o serviço de banco de dados relacional gerenciado da AWS, ideal para armazenar os registros da empresa — como dados de funcionários, vendas, clientes, fornecedores e estoque — em tabelas estruturadas com segurança e alta disponibilidade.
+Ao utilizar o RDS, eliminamos a necessidade de possuir um servidor físico para hospedar o banco de dados, pois a AWS assume toda a infraestrutura, incluindo backups automáticos, atualizações, monitoramento e manutenção.
+Com a configuração de Multi-AZ, os dados são replicados automaticamente para outra zona de disponibilidade dentro da mesma região, garantindo continuidade do serviço caso ocorra alguma falha. Isso assegura acesso contínuo às informações e mais segurança para os dados da empresa, além da flexibilidade de aumentar os recursos conforme a demanda.]
+
+Etapa 3: 
+- [Amazon Virtual Private Cloud]
+- [Criação de uma rede privada e gerenciável]
+- [A Amazon VPC permite que nossa empresa crie uma rede privada totalmente isolada dentro da nuvem da AWS, garantindo controle total sobre segurança, acesso e tráfego. Com ela, podemos definir sub-redes, firewalls, zonas de segurança e regras de comunicação entre sistemas, mantendo nossos servidores e bancos de dados protegidos de acessos indevidos.
+Além disso, a VPC nos permite conectar a infraestrutura da AWS ao nosso ambiente local, caso necessário, mantendo políticas de segurança corporativas. Isso nos proporciona uma arquitetura mais segura, escalável e alinhada às boas práticas de proteção de dados, sem a necessidade de manter equipamentos físicos de rede.]
+
+
+
+## Conclusão
+A implementação de ferramentas na empresa Abstergo Industries tem como esperado reduzir custos, terceirizar a responsabilidade da infraestrutura e manutenção de equipamentos e servidores o que aumentarão a eficiência e a produtividade da empresa. Recomenda-se a continuidade da utilização das ferramentas implementadas e a busca por novas tecnologias que possam melhorar ainda mais os processos da empresa.
+
+
+
+Assinatura do Responsável pelo Projeto:
